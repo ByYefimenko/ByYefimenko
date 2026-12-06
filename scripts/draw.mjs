@@ -40,19 +40,20 @@ body { font-family: 'Monaspace Xenon', monospace; -webkit-font-smoothing: antial
 </style></head>`;
 
 /**
- * The header: the home page's 60/40 split in one frame. Name, role and stack
- * on the left; the character field, boxed and masked as on the site, right.
+ * The header: the LinkedIn banner (yefimenko.tech's scripts/cards.mjs) at its
+ * 4:1, without the room it leaves for the profile photo. Name, role and the
+ * site on the left; the character field, boxed and masked as on the site, right.
  */
 const T = Number(process.env.T ?? 12);
-const W = 1200;
-const H = 360;
+const W = 1584;
+const H = 396;
 const header = (c) => `${head(c)}<body style="width:${W}px;height:${H}px;position:relative">
 <div style="position:absolute;left:4px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center">
-  <div class="title" style="font-size:88px">Viacheslav Yefimenko</div>
-  <div style="margin-top:24px;font-size:24px;color:${c.muted}">Software engineer · Lincoln, UK</div>
-  <div style="margin-top:40px;font-size:19px;color:${c.faint}">Python · TypeScript · C# · FastAPI · React · SQL · Docker</div>
+  <div class="title" style="font-size:96px">Viacheslav Yefimenko</div>
+  <div style="margin-top:29px;font-size:24px;color:${c.muted}">Software engineer · Python &amp; TypeScript, end to end</div>
+  <div style="margin-top:53px;font-size:24px;color:${c.faint}">yefimenko.tech</div>
 </div>
-<div style="position:absolute;right:4px;top:8px;width:400px;height:${H - 16}px;border:1px solid ${c.line};border-radius:12px;overflow:hidden">
+<div style="position:absolute;right:4px;top:40px;width:394px;height:${H - 80}px;border:1px solid ${c.line};border-radius:12px;overflow:hidden">
   <canvas style="display:block;width:100%;height:100%;mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 45%,transparent 100%)"></canvas>
 </div>
 <script>
