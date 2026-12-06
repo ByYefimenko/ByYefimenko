@@ -50,7 +50,7 @@ const H = 396;
 const header = (c) => `${head(c)}<body style="width:${W}px;height:${H}px;position:relative">
 <div style="position:absolute;left:4px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center">
   <div class="title" style="font-size:96px">Viacheslav Yefimenko</div>
-  <div style="margin-top:29px;font-size:24px;color:${c.muted}">Software engineer · Python &amp; TypeScript, end to end</div>
+  <div style="margin-top:29px;font-size:24px;color:${c.muted}">Software engineer · UK</div>
   <div style="margin-top:53px;font-size:24px;color:${c.faint}">yefimenko.tech</div>
 </div>
 <div style="position:absolute;right:4px;top:40px;width:394px;height:${H - 80}px;border:1px solid ${c.line};border-radius:12px;overflow:hidden">
